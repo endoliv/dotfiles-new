@@ -1,0 +1,5 @@
+require("lua.autostart")
+require("lua.env")
+require("lua.settings")
+require("lua.rules")
+require("lua.keybinds")
